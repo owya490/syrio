@@ -29,18 +29,6 @@ const geekTrend = localFont({
   display: "swap",
 });
 
-const serif12 = localFont({
-  src: "../../public/fonts/Serif12_Beta_Rg/Serif12Beta-Italic.otf",
-  variable: "--font-serif12",
-  display: "swap",
-});
-
-const youSheBiaoTiHei = localFont({
-  src: "../../public/fonts/YouSheBiaoTiHei/YouSheBiaoTiHei-2.ttf",
-  variable: "--font-youshe",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: sharedMessages.metadata.title,
   description: sharedMessages.metadata.description,
@@ -59,7 +47,7 @@ export default function RootLayout({
   return (
     <html lang="en" style={{ colorScheme: "dark" }}>
       <body
-        className={`${archivo.variable} ${montserrat.variable} ${bankGothic.variable} ${geekTrend.variable} ${serif12.variable} ${youSheBiaoTiHei.variable} antialiased bg-syrio-black`}
+        className={`${archivo.variable} ${montserrat.variable} ${bankGothic.variable} ${geekTrend.variable} antialiased bg-syrio-black`}
       >
         <AppShell>{children}</AppShell>
       </body>
