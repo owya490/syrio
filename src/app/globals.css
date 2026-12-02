@@ -12,8 +12,6 @@
   --font-bank-gothic: var(--font-bank-gothic);
   --font-archivo: var(--font-archivo);
   --font-geek-trend: var(--font-geek-trend);
-  --font-serif12: var(--font-serif12);
-  --font-youshe: var(--font-youshe);
 }
 
 :root {
@@ -152,14 +150,6 @@ body {
 
 .font-geek-trend {
   font-family: var(--font-geek-trend), sans-serif;
-}
-
-.font-serif12 {
-  font-family: var(--font-serif12), serif;
-}
-
-.font-youshe {
-  font-family: var(--font-youshe), sans-serif;
 }
 
 /* Syrio White Glow Hover Effects */
