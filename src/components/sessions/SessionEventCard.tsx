@@ -64,9 +64,11 @@ export default function SessionEventCard({ event }: SessionEventCardProps) {
               {event.location}
             </p>
 
-            <p className="font-archivo text-[0.65rem] sm:text-xs text-syrio-white/60">
-              {event.vacancy} {event.vacancy === 1 ? eventMessages.booking.vacancy.spot : eventMessages.booking.vacancy.spots} {eventMessages.booking.vacancy.available}
-            </p>
+            {!event.hideVacancy && (
+              <p className="font-archivo text-[0.65rem] sm:text-xs text-syrio-white/60">
+                {event.vacancy} {event.vacancy === 1 ? eventMessages.booking.vacancy.spot : eventMessages.booking.vacancy.spots} {eventMessages.booking.vacancy.available}
+              </p>
+            )}
           </div>
         </div>
       </div>
@@ -111,9 +113,11 @@ export default function SessionEventCard({ event }: SessionEventCardProps) {
             <p className="font-archivo text-sm text-syrio-white/60 truncate">
               {event.location}
             </p>
-            <p className="font-archivo text-xs text-syrio-white/60">
-              {event.vacancy} {event.vacancy === 1 ? eventMessages.booking.vacancy.spot : eventMessages.booking.vacancy.spots} {eventMessages.booking.vacancy.available}
-            </p>
+            {!event.hideVacancy && (
+              <p className="font-archivo text-xs text-syrio-white/60">
+                {event.vacancy} {event.vacancy === 1 ? eventMessages.booking.vacancy.spot : eventMessages.booking.vacancy.spots} {eventMessages.booking.vacancy.available}
+              </p>
+            )}
           </div>
         </div>
       </div>
